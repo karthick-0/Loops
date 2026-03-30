@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loops</title>
+</head>
+<body>
+    <h1> Open console log for output </h1>
+
+    <button onclick="forLoop()">For Loop</button> <br>
+    <button onclick="whileLoop()">While Loop</button> <br>
+    <button onclick="dowhileLoop()">Do-While Loop</button> <br>
+    <button onclick="continue_and_break()">continue & break</button> <br>
+
+
+    <script>
+        
+        function forLoop(){
+            for(let i=1;i<=10;i++){
+                console.log(i);
+            }
+            console.log("1 to 10 numbers printed in the console using for loop");
+            alert("Check console for outputs");
+        }
+
+        function whileLoop(){
+            let i = 1;
+            while (i<=5) {
+                console.log(i);
+                i++;
+            }
+            console.log("1 to 5 numbers printed in the console using While loop");
+            alert("Check console for outputs");
+        }
+
+        function dowhileLoop(){
+            let i = 1;
+            do {
+                console.log(i);
+                i++;
+            } while (i<=5);
+            console.log("1 to 5 numbers printed in the console using Do-While loop");
+            alert("Check console for outputs");
+        }
+
+        function continue_and_break(){
+            for(let i=1; i<=10; i++){
+                if(i===5){
+                    continue;
+                }
+                if(i===8){
+                    break;
+                }
+                console.log(i);
+            }
+                console.log("1 to 10 numbers printed and skipped the number while i=5 & will break the iteration while i=8 , in the console using continue and break statement");
+            alert("Check console for outputs");
+
+        }
+        
+    </script>
+</body>
+</html>
